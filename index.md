@@ -4,6 +4,8 @@ title: StickerSwipe Datenschutzerklaerung
 
 # Datenschutzerklärung – StickerSwipe
 
+[English version](en/)
+
 
 Verantwortlich: Matthew Gohl, Merzigerstraße 11, 51107 Köln, mgohl.dev@gmail.com
  
