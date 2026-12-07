@@ -61,4 +61,8 @@ Legal basis: performance of the purchase contract (Art. 6(1)(b) GDPR) or statuto
 
 Under the GDPR you have, among other things, the right of access, rectification, erasure, withdrawal of consent and to lodge a complaint with a supervisory authority. The app does not transmit any data to us (for order details in the Play Console see section 7); you can remove all app data by clearing the app data or uninstalling the app. For advertising data, please contact Google or use the privacy options in the app.
 
-Last updated: December 4, 2026
+## 9. Testing phase sign-up (website)
+
+On mxtthewwww.github.io you can sign up as a tester for the closed test of StickerSwipe on Google Play using a Google Forms form (provider: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland). The form collects the email address of your Google account and, optionally, your first name. I only use these details to add you as a tester in the Google Play Console and send you the test link, and delete them at the latest when the testing phase ends. The legal basis is your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time by emailing mgohl.dev@gmail.com. Google may also transfer data to the USA; Google is certified under the EU-US Data Privacy Framework. More: policies.google.com/privacy
+
+Last updated: December 7, 2026

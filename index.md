@@ -52,4 +52,7 @@ Rechtsgrundlage: Erfüllung des Kaufvertrags (Art. 6 Abs. 1 lit. b DSGVO) bzw. g
 8. Deine Rechte
 Du hast nach der DSGVO u. a. das Recht auf Auskunft, Berichtigung, Löschung, Widerruf einer Einwilligung und Beschwerde bei einer Aufsichtsbehörde. Die App überträgt keine Daten an uns (zu Bestellangaben in der Play Console siehe Abschnitt 7); alle App-Daten entfernst du durch Löschen der App-Daten oder Deinstallation. Für die Werbedaten wende dich an Google oder nutze die Datenschutz-Optionen in der App.
 
-Stand: 04.12.2026
+9. Anmeldung zur Testphase (Website)
+Auf mxtthewwww.github.io kannst du dich über ein Formular von Google Forms (Anbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) als Tester für den geschlossenen Test von StickerSwipe bei Google Play anmelden. Verarbeitet werden die E-Mail-Adresse deines Google-Kontos und, freiwillig, dein Vorname. Ich nutze diese Angaben nur, um dich in der Google Play Console als Tester einzutragen und dir den Test-Link zu schicken, und lösche sie spätestens nach Ende der Testphase. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du jederzeit per E-Mail an mgohl.dev@gmail.com widerrufen kannst. Google kann Daten auch in die USA übermitteln; Google ist nach dem EU-US Data Privacy Framework zertifiziert. Mehr dazu: policies.google.com/privacy
+
+Stand: 07.12.2026
